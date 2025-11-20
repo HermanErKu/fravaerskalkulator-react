@@ -134,7 +134,7 @@ const Calculator = ({ fag_data, studiefag }) => {
           }
         </select><br /><br /><br />
 
-        <label htmlFor="fag">Hvilket fag skal du ta fri?</label><br />
+        <label htmlFor="fag">Hvilket fag skal du ta fri fra?</label><br />
         <select name="fag" id="fag" onChange={handleFagChange}>
           {optionsArray}
         </select><br /><br /><br />
@@ -148,20 +148,13 @@ const Calculator = ({ fag_data, studiefag }) => {
 
       <div id="percents">
         <div>
-          <strong>Hele året:</strong>
+          <strong>Fravær i prosent:</strong>
           {wholePercent > 10 ? <p style={{ color: '#FF0000' }}>{wholePercent}%</p> : wholePercent > 5 ? <p style={{ color: '#ff8c00' }}>{wholePercent}%</p> : <p>{wholePercent}%</p>}
           {wholePercent > 10 ? <p>❗</p> : wholePercent > 5 ? <p>⚠️</p> : <p></p>}
         </div>
 
-        <div>
-          <strong>Halvår:</strong>
-          {halfPercent > 20 ? <p style={{ color: '#FF0000' }}>{halfPercent}%</p> : halfPercent > 10 ? <p style={{ color: '#ff8c00' }}>{halfPercent}%</p> : <p>{halfPercent}%</p>}
-          {halfPercent > 20 ? <p>❗</p> : halfPercent > 10 ? <p>⚠️</p> : <p></p>}
-        </div>
+
       </div>
-
-
-
       <br /><br /><br /><br /><br />
       <a style={{ textDecoration: "underline" }} href="/rapporter">Funnet en feil? Rapporter den her!</a>
     </div>
